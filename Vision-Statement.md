@@ -6,4 +6,4 @@ One of our member family businesses is an apartment rental broker that also want
 
 ### Vision statement
 
-
+This application is for people who want to rent a condo's unit. Our application will provide the detail about the condo's unit that you're interest about, 

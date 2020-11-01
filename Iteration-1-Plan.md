@@ -19,4 +19,4 @@ A working application with that can lists properties (condos), its room, and its
 To be Added.
 
 ### Retrospective
-To be Added.
+Chanathip: The lack of cohesion causes delay to the project.

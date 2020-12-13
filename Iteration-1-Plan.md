@@ -16,7 +16,10 @@ A working application with that can lists properties (condos), its room, and its
 4. Data are linked correctly (such as a room belongs to a correct condo).
 
 ### Task
-To be Added.
+1. Create initial models
+2. Set up database
+3. UI for Condo, Unit, Index pages
+5. Create unittests
 
 ### Retrospective
 Chanathip: The lack of cohesion causes delay to the project.

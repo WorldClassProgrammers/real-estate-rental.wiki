@@ -21,7 +21,7 @@ A working application with that can lists properties (condos), its room, and its
 3. UI for Condo, Unit, Index pages
 5. Create unittests
 
-For other tasks see project board: [Iteration 1](../../projects/1)
+For other tasks see project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/projects/3)
 
 ### Retrospective
 Chanathip: The lack of cohesion causes delay to the project.

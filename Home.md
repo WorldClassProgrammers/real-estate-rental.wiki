@@ -1,5 +1,5 @@
 # Real Estate Rental Project Wiki
-Welcome to the real-estate-rental wiki!
+Welcome to the real-estate-rental wiki page
 
 
 * [[Vision Statement]]

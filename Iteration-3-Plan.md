@@ -1,13 +1,14 @@
 ##  Iteration 3 Plan
 
 ### Goal:
-...
+A complete deployed website with google map API, map search filter, more improved UI and OAuthentication with Google and GitHub.
 
 ## Features 
-1. ...
-2. ...
-3. ...
-4. ...
+1. Google map API in upload form for owner to mark location for their condo.
+2. OAuthentication with Google and GitHub.
+3. BTS location search filter.
+4. Direct email when making an inquiry
+5. Google map API shown in condo and unit page.
 
 ### Evaluation Criteria
 1. All Unittest passed.
@@ -17,6 +18,7 @@
 5. Website deployed in cloud.
 6. Google Map API displayed correctly and be able to navigate.
 7. When selecting inquiry button, site leads to sending direct email to condo's owner.
+8. User can sign in with Google and GitHub.
 
 ### Task
 See project board: [Iteration 3](https://github.com/ZEZAY/real-estate-rental/projects/4)

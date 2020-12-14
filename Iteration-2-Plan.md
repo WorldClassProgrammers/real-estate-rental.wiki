@@ -16,7 +16,7 @@ Add user authentication, forms for feedback and reviews, improve model, and enha
 4. Redirection are generated correctly when invalid/authenticated-only link is invoked.
 
 ### Task
-To be Added.
+See project board: [Iteration 2](../../projects/3)
 
 ### Retrospective
 To be Added.

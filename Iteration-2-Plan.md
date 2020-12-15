@@ -23,7 +23,7 @@ See project board: [Iteration 2](https://github.com/ZEZAY/real-estate-rental/pro
 ### What went well?
 -
 ### What didn't go well?
-- Chanathip: The lack of cohesion causes delay to the project.
+- 
 ### What have you learned?
 -
 ### What could be improved?

@@ -19,4 +19,12 @@ Add user authentication, forms for feedback and reviews, improve model, and enha
 See project board: [Iteration 2](https://github.com/ZEZAY/real-estate-rental/projects/3)
 
 ### Retrospective
-To be Added.
+
+### What went well?
+-
+### What didn't go well?
+- Chanathip: The lack of cohesion causes delay to the project.
+### What have you learned?
+-
+### What could be improved?
+-

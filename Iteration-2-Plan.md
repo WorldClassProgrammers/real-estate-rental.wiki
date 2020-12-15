@@ -18,7 +18,7 @@ Add user authentication, forms for feedback and reviews, improve model, and enha
 ### Task
 See project board: [Iteration 2](https://github.com/ZEZAY/real-estate-rental/projects/3)
 
-### Retrospective
+## Retrospective
 
 ### What went well?
 -

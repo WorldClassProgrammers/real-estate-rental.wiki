@@ -16,12 +16,15 @@ A working application with that can lists properties (condos), its room, and its
 4. Data are linked correctly (such as a room belongs to a correct condo).
 
 ### Task
-1. Create initial models
-2. Set up database
-3. UI for Condo, Unit, Index pages
-5. Create unittests
+See project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/projects/1)
 
-For other tasks see project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/projects/1)
+## Retrospective
 
-### Retrospective
-Chanathip: The lack of cohesion causes delay to the project.
+### What went well?
+-
+### What didn't go well?
+- Chanathip: The lack of cohesion causes delay to the project.
+### What have you learned?
+-
+### What could be improved?
+-

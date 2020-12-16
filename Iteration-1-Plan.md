@@ -21,7 +21,7 @@ See project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/pro
 ## Retrospective
 
 ### What went well?
-- 
+- (-)
 ### What didn't go well?
 - The lack of cohesion causes delay to the project.
 - The lack of tracking progress on project task board

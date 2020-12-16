@@ -24,8 +24,16 @@ See project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/pro
 - 
 ### What didn't go well?
 - The lack of cohesion causes delay to the project.
-- 
+- The lack of tracking progress on project task board
+- The late mock-up design
+- Pull requests with no comment
+- Team members not communicating enough
+
 ### What have you learned?
-- 
+- How to write in HTML
+- How to write in CSS
+- We learned how to work together
+
 ### What could be improved?
-- 
+- Team members should communicate more.
+- We should finish all models before working on UI

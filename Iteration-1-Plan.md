@@ -21,10 +21,11 @@ See project board: [Iteration 1](https://github.com/ZEZAY/real-estate-rental/pro
 ## Retrospective
 
 ### What went well?
--
+- 
 ### What didn't go well?
-- Chanathip: The lack of cohesion causes delay to the project.
+- The lack of cohesion causes delay to the project.
+- 
 ### What have you learned?
--
+- 
 ### What could be improved?
--
+- 

@@ -26,10 +26,22 @@ See project board: [Iteration 3](https://github.com/ZEZAY/real-estate-rental/pro
 ## Retrospective
 
 ### What went well?
--
+- Git workflow improved
+- Google map API
+
 ### What didn't go well?
-- 
+- Several bugs from late refactoring
+- Deployment: media file not working due to refactoring problem
+- Rushed late documentation
+- Google cloud services charge large amount of money.
+- Not enough time for additional features based on plan.
+
 ### What have you learned?
--
+- How to properly use static path, media path
+- Google cloud services
+- Cloud deployment
+
 ### What could be improved?
--
+- Time management
+- Task assignment
+- Documentation should be working on incrementally.
